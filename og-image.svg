@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF9F0"/>
+      <stop offset="50%" style="stop-color:#F0F4FF"/>
+      <stop offset="100%" style="stop-color:#F5F0FF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#F8F9FA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1100" cy="80" r="180" fill="#FF8C00" opacity="0.06"/>
+  <circle cx="100" cy="550" r="140" fill="#4DABF7" opacity="0.06"/>
+  <circle cx="600" cy="630" r="200" fill="#51CF66" opacity="0.04"/>
+
+  <!-- Main card -->
+  <rect x="80" y="60" width="1040" height="510" rx="32" fill="url(#card)" opacity="0.95"
+    style="filter: drop-shadow(0 20px 60px rgba(0,0,0,0.08))"/>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="60" width="8" height="510" rx="4" fill="#FF8C00"/>
+
+  <!-- Emoji -->
+  <text x="160" y="260" font-size="120" font-family="Apple Color Emoji, Segoe UI Emoji">🥗</text>
+
+  <!-- App name -->
+  <text x="330" y="210" font-family="Inter, Helvetica Neue, sans-serif" font-size="72" font-weight="800" fill="#212529">NutriTrack</text>
+
+  <!-- By line -->
+  <text x="334" y="268" font-family="Inter, Helvetica Neue, sans-serif" font-size="32" font-weight="600" fill="#FF8C00">by Vira Lunagaria ✨</text>
+
+  <!-- Divider -->
+  <rect x="330" y="295" width="720" height="2" rx="1" fill="#F1F3F5"/>
+
+  <!-- Description -->
+  <text x="330" y="348" font-family="Inter, Helvetica Neue, sans-serif" font-size="28" font-weight="500" fill="#495057">Track meals · Monitor macros · AI Coach</text>
+  <text x="330" y="396" font-family="Inter, Helvetica Neue, sans-serif" font-size="28" font-weight="500" fill="#868E96">Daily WhatsApp summaries · Weekly reports</text>
+
+  <!-- Feature pills -->
+  <rect x="330" y="430" width="160" height="44" rx="22" fill="#FFF3E0"/>
+  <text x="410" y="458" font-family="Inter, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#FF8C00" text-anchor="middle">🔥 Calories</text>
+
+  <rect x="506" y="430" width="155" height="44" rx="22" fill="#FFF5F5"/>
+  <text x="583" y="458" font-family="Inter, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#E03131" text-anchor="middle">💪 Protein</text>
+
+  <rect x="677" y="430" width="130" height="44" rx="22" fill="#EBFBEE"/>
+  <text x="742" y="458" font-family="Inter, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#2F9E44" text-anchor="middle">🤖 AI Coach</text>
+
+  <rect x="823" y="430" width="160" height="44" rx="22" fill="#E7F5FF"/>
+  <text x="903" y="458" font-family="Inter, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#1565C0" text-anchor="middle">📊 Reports</text>
+</svg>
